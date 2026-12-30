@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Phone Booster & Gaming Mode (ADB)</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      max-width: 560px;
+      width: 100%;
+      padding: 32px 26px;
+      text-align: center;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(0, 229, 255, 0.12);
+      color: #00e5ff;
+      border: 1px solid rgba(0, 229, 255, 0.35);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 24px; margin-bottom: 10px; color: #fff; }
+    p.desc { font-size: 14px; color: #9ca3af; line-height: 1.7; margin-bottom: 22px; }
+    .features {
+      text-align: right;
+      background: #0d1117;
+      border: 1px solid #30363d;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      list-style: none;
+    }
+    .features li {
+      font-size: 14px;
+      padding: 6px 0;
+      color: #cbd5e1;
+      border-bottom: 1px solid #21262d;
+    }
+    .features li:last-child { border-bottom: none; }
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .btn {
+      display: inline-block;
+      width: 100%;
+      background: linear-gradient(135deg, #00c6ff, #0072ff);
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: bold;
+      padding: 14px 20px;
+      border-radius: 10px;
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-android {
+      background: linear-gradient(135deg, #00b09b, #059669);
+    }
+    .btn:hover { opacity: 0.92; transform: translateY(-1px); }
+    .note {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #8b949e;
+      line-height: 1.7;
+      text-align: right;
+      background: #0d1117;
+      padding: 12px 14px;
+      border-radius: 8px;
+      border: 1px solid #21262d;
+    }
+    code {
+      background: #161b22;
+      padding: 2px 6px;
+      border-radius: 4px;
+      color: #79c0ff;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">تأثير حقيقي عبر ADB • بدون روت</div>
+    <h1>أداة تسريع الهاتف ووضع الألعاب</h1>
+    <p class="desc">
+      أداة لتحسين أداء الأندرويد بأوامر حقيقية (تسريع الواجهة، تنظيف الكاش، وضع اللعب، وقياس البنج الفعلي).
+    </p>
+
+    <ul class="features">
+      <li>⚡ تقليل سرعة حركات الواجهة إلى <code>0.5x</code></li>
+      <li>🧹 تنظيف كاش النظام والملفات المؤقتة <code>.tmp / .log</code></li>
+      <li>🎮 تفعيل وضع الألعاب (DND + تجميد تطبيقات الخلفية)</li>
+      <li>📡 قياس البنج الحقيقي من داخل الهاتف مباشرة</li>
+      <li>↩️ زر لإرجاع كل الإعدادات لوضعها الطبيعي</li>
+    </ul>
+
+    <div class="buttons">
+      <a class="btn" href="./phone-booster.py" download="phone-booster.py">
+        💻 تنزيل للكمبيوتر (phone-booster.py)
+      </a>
+
+      <a class="btn btn-android" href="./boost.sh" download="boost.sh">
+        📱 تنزيل للأندرويد (boost.sh)
+      </a>
+    </div>
+
+    <p class="note">
+      <b>• للكمبيوتر (Windows):</b> شغّله بالأمر <code>python phone-booster.py</code> بعد توصيل الهاتف وتفعيل تصحيح أخطاء USB.<br>
+      <b>• للأندرويد:</b> بعد تنزيل <code>boost.sh</code> شغّله داخل <b>Termux</b> أو <b>LADB / Shizuku</b> بالأمر <code>sh boost.sh</code>.<br>
+      (ولو حوّلت البرنامج لملف <code>.exe</code> أو <code>.apk</code>، غيّر مسار <code>href</code> في الزرار لاسم الملف الجديد)
+    </p>
+  </div>
+</body>
+</html>
